@@ -3,7 +3,7 @@
   "type": "basic",
   "mode": "both",
   "title": "Lens filters",
-  "summary": "What each type of filter does, and when it's worth carrying.",
+  "summary": "What each filter does, how strong an ND to buy, and when to carry them.",
   "tags": [
     "filter",
     "polariser",
@@ -97,6 +97,88 @@
     },
     {
       "t": "h",
+      "text": "ND filters: how strong"
+    },
+    {
+      "t": "p",
+      "text": "A neutral density (ND) filter darkens everything evenly, without changing colour. Each stop of ND doubles the shutter time you need."
+    },
+    {
+      "t": "table",
+      "head": [
+        "Name",
+        "Density",
+        "Stops",
+        "1/125 s becomes"
+      ],
+      "rows": [
+        [
+          "ND2",
+          "0.3",
+          "1",
+          "1/60 s"
+        ],
+        [
+          "ND4",
+          "0.6",
+          "2",
+          "1/30 s"
+        ],
+        [
+          "ND8",
+          "0.9",
+          "3",
+          "1/15 s"
+        ],
+        [
+          "ND64",
+          "1.8",
+          "6",
+          "1/2 s"
+        ],
+        [
+          "ND1000",
+          "3.0",
+          "10",
+          "8 s"
+        ]
+      ]
+    },
+    {
+      "t": "table",
+      "head": [
+        "Use",
+        "Typical filter"
+      ],
+      "rows": [
+        [
+          "Wide aperture in full sun (portraits)",
+          "ND4–ND8"
+        ],
+        [
+          "Video at the 180° shutter",
+          "ND8–ND64 or variable"
+        ],
+        [
+          "Silky waterfall in daylight",
+          "ND64"
+        ],
+        [
+          "Streaky clouds, empty streets",
+          "ND1000"
+        ]
+      ]
+    },
+    {
+      "t": "list",
+      "items": [
+        "Compose and focus **before** fitting a strong filter: the view gets very dark.",
+        "Strong NDs can add a colour cast. Shoot RAW, or set a custom white balance through the filter.",
+        "Variable NDs show a dark X across wide-angle shots at their strongest end."
+      ]
+    },
+    {
+      "t": "h",
       "text": "Graduated ND: which edge"
     },
     {
@@ -173,11 +255,6 @@
     },
     {
       "t": "link",
-      "id": "nd-filters",
-      "text": "Basics: ND filters in detail"
-    },
-    {
-      "t": "link",
       "id": "bulb-mode",
       "text": "Guide: bulb mode with a strong ND"
     },
@@ -185,6 +262,16 @@
       "t": "link",
       "id": "solar-eclipse",
       "text": "Guide: solar eclipse (solar filter safety)"
+    },
+    {
+      "t": "link",
+      "id": "long-exposure-water",
+      "text": "Guide: silky water"
+    },
+    {
+      "t": "link",
+      "id": "shutter-180",
+      "text": "Lesson: the 180° shutter rule (ND for video)"
     },
     {
       "t": "tool",

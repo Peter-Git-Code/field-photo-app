@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-29.1",
+  "version": "2026-11-29.2",
   "devices": [
     {
       "id": "canon-r10",
@@ -85,6 +85,11 @@
     }
   ],
   "changes": [
+    {
+      "date": "2026-11-29",
+      "kind": "updated",
+      "text": "ND filters merged into Lens filters"
+    },
     {
       "date": "2026-11-29",
       "kind": "new",
@@ -1313,19 +1318,6 @@
       "file": "basics/flash-range.json"
     },
     {
-      "id": "nd-filters",
-      "type": "basic",
-      "mode": "both",
-      "title": "ND filters",
-      "summary": "Sunglasses for the lens: slower shutter in bright light.",
-      "tags": [
-        "nd filter",
-        "long exposure",
-        "video"
-      ],
-      "file": "basics/nd-filters.json"
-    },
-    {
       "id": "star-shutter",
       "type": "basic",
       "mode": "photo",
@@ -1356,7 +1348,7 @@
       "type": "basic",
       "mode": "both",
       "title": "Lens filters",
-      "summary": "What each type of filter does, and when it's worth carrying.",
+      "summary": "What each filter does, how strong an ND to buy, and when to carry them.",
       "tags": [
         "filter",
         "polariser",

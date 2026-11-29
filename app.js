@@ -5,7 +5,7 @@
 (function () {
   "use strict";
 
-  var APP_VERSION = "15"; // keep in step with SHELL_VERSION in sw.js
+  var APP_VERSION = "16"; // keep in step with SHELL_VERSION in sw.js
   var view = document.getElementById("view");
   var CONTENT = "content/";
   var TYPES = { basic: "Basics", guide: "How-to guides", lesson: "Lessons" };
@@ -476,7 +476,10 @@
   }
 
   // ---------- Item (basic, guide, lesson) ----------
+  // Pages that were merged into another keep working from old links and notes.
+  var MOVED = { "nd-filters": "lens-filters" };
   function renderItem(id) {
+    if (MOVED[id] && !findMeta(id)) { location.replace("#/item/" + MOVED[id]); return; }
     var meta = findMeta(id);
     if (!meta) throw new Error("That guide isn't in the library.");
     add(view, [header(null, "#/", "Guides"), el("p", { class: "muted", text: "Loading…" })]);
@@ -772,11 +775,11 @@
 
   // Tool -> the basics that explain it. Keep in step with the "tool" blocks in content/basics.
   var TOOL_BASICS = {
-    exposure: ["exposure-triangle", "metering-modes", "histogram", "nd-filters"],
+    exposure: ["exposure-triangle", "metering-modes", "histogram", "lens-filters"],
     equiv: ["exposure-triangle", "aperture", "shutter-speed", "iso"],
     dof: ["depth-of-field", "aperture", "focal-length"],
     flash: ["flash-range", "pop-up-flash"],
-    nd: ["nd-filters", "lens-filters", "shutter-speed"],
+    nd: ["lens-filters", "shutter-speed"],
     timelapse: ["timelapse-basics", "light-phases"],
     stars: ["star-shutter", "focal-length", "low-light"]
   };

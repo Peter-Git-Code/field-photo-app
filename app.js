@@ -224,7 +224,10 @@
   function pageSections() {
     var seen = {}, list = [], here = "";
     view.querySelectorAll("h2, h3, .lab, summary, .fig figcaption").forEach(function (h) {
-      var text = h.textContent.replace(/\s+/g, " ").trim();
+      if (h.tagName === "LABEL") return; // form-control labels aren't page sections
+      var c = h.cloneNode(true);
+      c.querySelectorAll(".count").forEach(function (n) { n.remove(); }); // drop item-count badges
+      var text = c.textContent.replace(/\s+/g, " ").trim();
       if (!text || text.length > 80 || seen[text]) return;
       seen[text] = true; list.push(text);
       if (h.getBoundingClientRect().top < window.innerHeight * 0.45) here = text;

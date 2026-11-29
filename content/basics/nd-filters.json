@@ -107,6 +107,11 @@
       "t": "link",
       "id": "bulb-mode",
       "text": "Guide: bulb mode, for minutes-long exposures"
+    },
+    {
+      "t": "link",
+      "id": "lens-filters",
+      "text": "Basics: all filter types"
     }
   ]
 }

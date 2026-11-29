@@ -5,7 +5,7 @@
 (function () {
   "use strict";
 
-  var APP_VERSION = "14"; // keep in step with SHELL_VERSION in sw.js
+  var APP_VERSION = "15"; // keep in step with SHELL_VERSION in sw.js
   var view = document.getElementById("view");
   var CONTENT = "content/";
   var TYPES = { basic: "Basics", guide: "How-to guides", lesson: "Lessons" };
@@ -776,7 +776,7 @@
     equiv: ["exposure-triangle", "aperture", "shutter-speed", "iso"],
     dof: ["depth-of-field", "aperture", "focal-length"],
     flash: ["flash-range", "pop-up-flash"],
-    nd: ["nd-filters", "shutter-speed"],
+    nd: ["nd-filters", "lens-filters", "shutter-speed"],
     timelapse: ["timelapse-basics", "light-phases"],
     stars: ["star-shutter", "focal-length", "low-light"]
   };

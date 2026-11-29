@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-28.13",
+  "version": "2026-11-29.1",
   "devices": [
     {
       "id": "canon-r10",
@@ -85,6 +85,11 @@
     }
   ],
   "changes": [
+    {
+      "date": "2026-11-29",
+      "kind": "new",
+      "text": "Basics: lens filters, what each type does, with a polariser diagram"
+    },
     {
       "date": "2026-11-28",
       "kind": "updated",
@@ -1345,6 +1350,22 @@
         "frames"
       ],
       "file": "basics/timelapse-basics.json"
+    },
+    {
+      "id": "lens-filters",
+      "type": "basic",
+      "mode": "both",
+      "title": "Lens filters",
+      "summary": "What each type of filter does, and when it's worth carrying.",
+      "tags": [
+        "filter",
+        "polariser",
+        "cpl",
+        "nd filter",
+        "graduated",
+        "uv"
+      ],
+      "file": "basics/lens-filters.json"
     }
   ]
 }

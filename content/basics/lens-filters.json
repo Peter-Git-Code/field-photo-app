@@ -1,0 +1,195 @@
+{
+  "id": "lens-filters",
+  "type": "basic",
+  "mode": "both",
+  "title": "Lens filters",
+  "summary": "What each type of filter does, and when it's worth carrying.",
+  "tags": [
+    "filter",
+    "polariser",
+    "cpl",
+    "nd filter",
+    "graduated",
+    "uv"
+  ],
+  "blocks": [
+    {
+      "t": "p",
+      "text": "Most filters do one job a computer can't fake afterwards: cut glare, slow the shutter, or hold back a bright sky. Here's what each one is for."
+    },
+    {
+      "t": "table",
+      "head": [
+        "Filter",
+        "What it does",
+        "Use it for"
+      ],
+      "rows": [
+        [
+          "**Polariser (CPL)**",
+          "Cuts reflections and glare; deepens blue sky. Turn the front ring to vary it.",
+          "Water, wet leaves, shop windows, blue skies"
+        ],
+        [
+          "**ND (neutral density)**",
+          "Darkens everything evenly so you can use a slower shutter or wider aperture.",
+          "Silky water, cloud streaks, video in sun"
+        ],
+        [
+          "**Variable ND**",
+          "Two polarising layers: turn to dial in about 2–8 stops.",
+          "Video, when the light keeps changing"
+        ],
+        [
+          "**Graduated ND (grad)**",
+          "Dark at the top, clear at the bottom: holds back a bright sky.",
+          "Sunsets, bright sky over a dark landscape"
+        ],
+        [
+          "**UV / clear**",
+          "Almost nothing on digital cameras. Protects the front glass.",
+          "Sand, spray, rough trips"
+        ],
+        [
+          "**Light pollution (night)**",
+          "Blocks the orange of old sodium street lamps.",
+          "Night skies near towns (less help with LED lights)"
+        ],
+        [
+          "**Mist / diffusion**",
+          "Softens highlights and skin for a gentle glow.",
+          "Portraits, a filmic video look"
+        ],
+        [
+          "**Star (cross screen)**",
+          "Turns points of light into star shapes.",
+          "City lights, Christmas lights"
+        ],
+        [
+          "**Close-up (diopter)**",
+          "A magnifying lens: focus closer than the lens normally can.",
+          "Cheap macro of flowers and insects"
+        ],
+        [
+          "**Solar filter**",
+          "Blocks almost all sunlight. The only safe way to point at the sun.",
+          "Eclipses, sunspots"
+        ]
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Polariser: where it works"
+    },
+    {
+      "t": "figure",
+      "src": "figures/polariser.svg",
+      "alt": "Seen from above: the sun on one side, you in the middle; the polariser's effect is strongest in the sky at 90 degrees to the sun and weak towards or away from it"
+    },
+    {
+      "t": "list",
+      "items": [
+        "Turn the ring while looking at the screen and stop where reflections vanish or the sky is deepest.",
+        "It costs about **1–2 stops** of light, so the shutter gets slower.",
+        "On very wide lenses (under about 24 mm full frame, 15 mm on APS-C) the sky can go patchy: dark in one part, light in another.",
+        "It doesn't remove reflections from metal, and does little on an overcast day."
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Graduated ND: which edge"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Type",
+        "Edge",
+        "Best for"
+      ],
+      "rows": [
+        [
+          "Soft",
+          "Gentle fade",
+          "Mountains, trees: an uneven horizon"
+        ],
+        [
+          "Hard",
+          "Sharp line",
+          "Sea and flat land: a straight horizon"
+        ],
+        [
+          "Reverse",
+          "Darkest at the middle line",
+          "Sunrise or sunset right on the horizon"
+        ]
+      ]
+    },
+    {
+      "t": "p",
+      "text": "Typical strengths are 2 or 3 stops (sold as 0.6 and 0.9). No grad? Take two shots, one for the sky and one for the land, and blend them, or bracket and merge to HDR."
+    },
+    {
+      "t": "h",
+      "text": "How filters fit"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Type",
+        "How",
+        "Good and bad"
+      ],
+      "rows": [
+        [
+          "Screw-in",
+          "Screws into the lens front thread",
+          "Cheap and simple; one size per lens"
+        ],
+        [
+          "Square / slot",
+          "Holder on an adapter ring; slide filters in",
+          "Grads can move up and down; bulky"
+        ],
+        [
+          "Magnetic",
+          "Snaps onto a magnetic ring",
+          "Fast to swap with gloves on"
+        ],
+        [
+          "Clip-on sets",
+          "Made for one action camera or drone",
+          "The only option for small cameras"
+        ]
+      ]
+    },
+    {
+      "t": "tips",
+      "items": [
+        "The thread size is printed on the lens front or inside the lens cap, after a ⌀ sign (for example ⌀49). Buy for your biggest lens and use **step-up rings** for smaller ones.",
+        "Stacking filters on a wide lens can darken the corners (vignetting). Use slim filters.",
+        "Take UV and protective filters off at night: bright lights bounce between filter and lens and make ghosts.",
+        "Cheap filters cost sharpness and add colour casts. One good polariser beats a bag of cheap ones."
+      ]
+    },
+    {
+      "t": "link",
+      "id": "nd-filters",
+      "text": "Basics: ND filters in detail"
+    },
+    {
+      "t": "link",
+      "id": "bulb-mode",
+      "text": "Guide: bulb mode with a strong ND"
+    },
+    {
+      "t": "link",
+      "id": "solar-eclipse",
+      "text": "Guide: solar eclipse (solar filter safety)"
+    },
+    {
+      "t": "tool",
+      "tool": "nd",
+      "text": "Work out the shutter with an ND filter"
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "id": "bali",
+  "place": "Bali",
+  "country": "Indonesia",
+  "checked": "2026-11-29",
+  "summary": "Drone flying, bringing a drone in, temple and ceremony etiquette",
+  "verdict": "Small drones are flown by tourists every day, but there's **no confirmed legal route for a foreigner to register one**, and temples, ceremonies and the airport zone are firmly off limits. Fly low, small, in daylight, away from people and sacred places, and ask first.",
+  "sections": [
+    {
+      "title": "Drone: quick answers",
+      "blocks": [
+        {
+          "t": "table",
+          "head": ["Question", "Answer"],
+          "rows": [
+            ["Can a tourist fly for fun?", "Widely done with small drones. No permit route for foreigners has been confirmed (see Registration)."],
+            ["Paid or client work?", "Needs Indonesian permits and usually a local licensed operator. Not covered here."],
+            ["Max height", "**120 m** above ground. Some guides say 150 m: use 120."],
+            ["When", "**Daylight only**, sunrise to sunset."],
+            ["How far", "Keep it in sight with your own eyes (visual line of sight)."],
+            ["People", "Not over people, crowds, roads, markets or beaches full of sunbathers."],
+            ["Airport", "Stay out of the Ngurah Rai zone (Tuban, Kuta, Jimbaran, Kedonganan). The DJI Fly map shows the edge."],
+            ["Temples and ceremonies", "**Never** without permission from the temple or the village (banjar). See No-fly places."],
+            ["Nyepi (Day of Silence)", "No flying, no going outside at all for 24 hours. See Nyepi below."]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Registration (unresolved)",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Indonesia's drone rules (**CASR Part 107**, ministerial regulation **PM 63/2021**, and **PM 37/2020** for controlled airspace) say drones of **250 g to 25 kg** are registered on the Ministry of Transport portal **SIDOPI-GO**."
+        },
+        {
+          "t": "p",
+          "text": "Reports say only **Indonesian citizens and companies** can register. A tourist's application was reported rejected for that reason in September 2026. Some 2025–26 travel guides say Bali requires pre-registration for every drone; others say nothing official requires it. None of them quote the regulation."
+        },
+        {
+          "t": "note",
+          "tone": "warn",
+          "text": "**Unconfirmed.** Whether a tourist may fly a 250 g+ drone without registering hasn't been settled in writing. A **sub-250 g** drone sits below the registration threshold. Check the weight on your drone's label, and check the DGCA (hubud.dephub.go.id) before you go."
+        }
+      ]
+    },
+    {
+      "title": "No-fly places in Bali",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "**Ngurah Rai airport** and its approach paths. The restricted zone covers much of the narrow neck of the island.",
+            "**Temples (pura)** of every size, and their grounds. Popular ones (Uluwatu, Tanah Lot, Besakih, Lempuyang, Ulun Danu Beratan, Tirta Empul) commonly post no-drone signs.",
+            "**Any ceremony or procession**, including cremations (ngaben). Flying over one is deeply offensive.",
+            "**Penglipuran village** (Bangli) bans drones in the village.",
+            "**Tampaksiring presidential palace** (next to Tirta Empul), military sites, police and government buildings.",
+            "Above crowds: Kuta, Seminyak and Canggu beaches at sunset, markets, festivals."
+          ]
+        },
+        {
+          "t": "note",
+          "tone": "bad",
+          "text": "**Pecalang** (village guards) and police can stop you and **confiscate the drone on the spot**. Indonesia's aviation law (Law 1/2009) allows fines and jail for flying in prohibited areas. Guides quote figures up to IDR 5 billion; the exact penalty isn't confirmed."
+        },
+        {
+          "t": "tips",
+          "title": "Places that usually work",
+          "items": [
+            "Rice terraces away from temples. Ask the farmer or warung owner first; a small fee is common.",
+            "Quiet coast and cliffs on the Bukit outside the airport zone, Nusa Penida and the east coast, early morning.",
+            "Ask your guesthouse or driver. They'll know which spots the banjar objects to."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Nyepi (Day of Silence)",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Bali's Saka New Year, usually in **March** (the date changes each year). For **24 hours from 6 am** the whole island stops: the airport closes, nobody goes outside, no lights at night. Tourists stay in their hotel."
+        },
+        {
+          "t": "list",
+          "items": [
+            "No drones, and no shooting outside, on Nyepi itself.",
+            "The night before (**Ogoh-ogoh** parades of giant demon figures) is a great shoot from the street. Don't fly over the parades.",
+            "Pecalang patrol the streets and enforce it."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bringing a drone in",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "**Customs:** a drone you're taking home again is personal kit. Answer honestly on the customs part of the **All Indonesia** arrival form if it asks about goods. Keep the receipt handy in case customs ask its value.",
+            "**Batteries in hand luggage only**, never in the hold. Tape the contacts or use the battery's cover, one bag per battery.",
+            "Under **100 Wh** per battery: no airline approval needed. **100–160 Wh**: airline approval, max 2. Small drone batteries are well under 100 Wh.",
+            "**IMEI registration** is for phones and devices with a SIM. Short-stay tourists generally don't need it. A drone without a 4G module isn't affected.",
+            "**Before you leave home:** log in to DJI Fly (the LITO X1 needs a login every 90 days, or it's limited to 30 m and 50 m), update firmware and the GEO zone map, download offline maps."
+          ]
+        },
+        {
+          "t": "note",
+          "tone": "warn",
+          "text": "Some airlines on regional hops (Lombok, Komodo, Java) are stricter about batteries. Check your airline's page."
+        }
+      ]
+    },
+    {
+      "title": "Photo and video at temples and ceremonies",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "**Wear a sarong and sash** (selendang), shoulders covered. Most temples lend them at the gate for a donation.",
+            "The **inner courtyard** (jeroan) is often for worshippers only. Shoot from where you're allowed to stand.",
+            "**Never stand higher than a priest** or worshippers, and don't climb walls, shrines or statues for an angle.",
+            "**Don't step on or over offerings** (canang sari), including the ones on pavements and in doorways.",
+            "**No flash** during prayers or ceremonies. Turn off the AF-assist lamp too.",
+            "Stay to the side of processions; don't walk through them for a shot.",
+            "Signs at many temples ask women who are menstruating not to enter. It's a local rule; respect it."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Photographing people"
+        },
+        {
+          "t": "list",
+          "items": [
+            "**Ask first** for close portraits. A smile and a gesture at the camera works. For children, ask a parent.",
+            "**Cremations (ngaben)** are public and photography is usually tolerated. Stay back, no flash, no drone, ask the family if you can.",
+            "At set-piece photo spots (Lempuyang \"Gates of Heaven\", swings, nest frames) you pay, queue and get a short slot. Tripods are often not allowed.",
+            "**Monkeys** at Uluwatu and the Ubud Monkey Forest snatch phones, sunglasses and lens caps. Hold on to straps."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Before you fly in Bali: checklist",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Drone weight checked (under 250 g is the easiest place to be).",
+            "DJI Fly logged in, firmware and GEO zones updated, offline maps downloaded.",
+            "Max Altitude set to 120 m in DJI Fly.",
+            "Spot is outside the airport zone and isn't a temple, ceremony, palace or crowd.",
+            "Landowner, guesthouse or banjar asked.",
+            "Daylight, drone in sight, not over people.",
+            "Not Nyepi."
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    { "name": "Directorate General of Civil Aviation (DGCA), Ministry of Transport", "url": "https://hubud.dephub.go.id/", "official": true },
+    { "name": "Indonesian Customs (Bea Cukai)", "url": "https://www.beacukai.go.id/", "official": true },
+    { "name": "IATA: lithium batteries for passengers", "url": "https://www.iata.org/en/programs/cargo/dgr/lithium-batteries/", "official": true },
+    { "name": "Dronesgator: Drone laws in Indonesia (2026)", "url": "https://dronesgator.com/drone-laws-in-indonesia" },
+    { "name": "Drone Traveller: Drone rules in Indonesia (reader reports)", "url": "https://drone-traveller.com/drone-laws-indonesia/" },
+    { "name": "Ubud Authority: Drone in Bali in 2026", "url": "https://ubudauthority.com/en/articles/bali-drone-photo-rules" },
+    { "name": "Go Bali Go: Bali drone regulations and no-fly zones", "url": "https://gobaligo.id/en/blog/bali-drone-regulations/" },
+    { "name": "Your Happiness Tours: Photography rules at Bali temples", "url": "https://yourhappinesstours.com/blog/photography-rules-bali-temples" }
+  ]
+}

@@ -33,5 +33,11 @@ for f in sorted((ROOT / "manuals").glob("*.json")):
     manuals.append(entry)
 index["manuals"] = manuals
 
+rules = []
+for f in sorted((ROOT / "rules").glob("*.json")):
+    r = json.loads(f.read_text())
+    rules.append({k: r[k] for k in ("id", "place", "country", "checked", "summary") if k in r} | {"file": f"rules/{f.name}"})
+index["rules"] = rules
+
 index_path.write_text(json.dumps(index, indent=2, ensure_ascii=False) + "\n")
-print(f"index.json: {len(items)} items, {len(manuals)} manuals, version {index['version']}")
+print(f"index.json: {len(items)} items, {len(manuals)} manuals, {len(rules)} places, version {index['version']}")

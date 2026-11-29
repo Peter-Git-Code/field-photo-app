@@ -130,6 +130,31 @@ for m in index.get("manuals", []):
             if gid not in ids:
                 err(f"manual {m['device']}: usedIn links missing item {gid}")
 
+import datetime
+for r in index.get("rules", []):
+    listed.add(r["file"])
+    p = ROOT / r["file"]
+    if not p.exists():
+        err(f"rules file {r['file']} missing")
+        continue
+    rule = json.loads(p.read_text())
+    for key in ("id", "place", "country", "checked", "summary"):
+        if rule.get(key) != r.get(key):
+            err(f"rules {r['id']}: index {key}={r.get(key)!r} but file has {rule.get(key)!r}")
+    try:
+        datetime.date.fromisoformat(rule.get("checked") or "")
+    except ValueError:
+        err(f"rules {r['id']}: checked must be a YYYY-MM-DD date")
+    if not rule.get("sources"):
+        err(f"rules {r['id']}: needs at least one source")
+    for src in rule.get("sources", []):
+        if not (src.get("name") and str(src.get("url", "")).startswith("https://")):
+            err(f"rules {r['id']}: each source needs a name and an https url")
+    if not any(src.get("official") for src in rule.get("sources", [])):
+        err(f"rules {r['id']}: needs at least one official source")
+    for s in rule.get("sections", []):
+        check_blocks(s.get("blocks", []), f"rules {r['id']} > {s.get('title')}")
+
 for f in ROOT.rglob("*.json"):
     rel = f.relative_to(ROOT).as_posix()
     if rel not in listed:
@@ -164,4 +189,4 @@ if errors:
     print("\n".join(errors))
     sys.exit(1)
 print(f"OK: {len(index['items'])} items, {len(index.get('manuals', []))} manuals, "
-      f"{len(used_media)} media files, version {index['version']}")
+      f"{len(index.get('rules', []))} places, {len(used_media)} media files, version {index['version']}")

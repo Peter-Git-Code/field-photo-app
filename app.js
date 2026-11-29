@@ -5,7 +5,7 @@
 (function () {
   "use strict";
 
-  var APP_VERSION = "16"; // keep in step with SHELL_VERSION in sw.js
+  var APP_VERSION = "17"; // keep in step with SHELL_VERSION in sw.js
   var view = document.getElementById("view");
   var CONTENT = "content/";
   var TYPES = { basic: "Basics", guide: "How-to guides", lesson: "Lessons" };
@@ -14,6 +14,7 @@
     index: null,        // content/index.json
     items: {},          // id -> loaded item JSON
     manuals: {},        // device id -> loaded manual JSON
+    rules: {},          // place id -> loaded rules JSON
     mode: store("mode") || "photo",
     kit: store("kit") || ["canon-r10", "dji-lito-x1", "dji-osmo-action-5-pro", "canon-speedlite-420ex"],
     custom: store("customDevices") || [],
@@ -120,6 +121,12 @@
     if (state.manuals[deviceId]) return Promise.resolve(state.manuals[deviceId]);
     return getJSON(CONTENT + m.file).then(function (j) { state.manuals[deviceId] = j; return j; });
   }
+  function loadRule(id) {
+    var r = (state.index.rules || []).filter(function (x) { return x.id === id; })[0];
+    if (!r) return Promise.reject(new Error("No rules for that place yet."));
+    if (state.rules[id]) return Promise.resolve(state.rules[id]);
+    return getJSON(CONTENT + r.file).then(function (j) { state.rules[id] = j; return j; });
+  }
   function findMeta(id) { return state.index.items.filter(function (i) { return i.id === id; })[0]; }
   function allDevices() { return (state.index.devices || []).concat(state.custom); }
   function device(id) { return allDevices().filter(function (d) { return d.id === id; })[0]; }
@@ -168,13 +175,15 @@
   // Download every content file so the whole library works offline.
   function downloadLibrary(fresh) {
     var files = state.index.items.map(function (i) { return i.file; })
-      .concat((state.index.manuals || []).map(function (m) { return m.file; }));
+      .concat((state.index.manuals || []).map(function (m) { return m.file; }))
+      .concat((state.index.rules || []).map(function (r) { return r.file; }));
     var done = 0, figs = {};
     return Promise.all(files.map(function (f) {
       return getJSON(CONTENT + f, fresh).then(function (j) {
         done++;
         if (j.id && j.type) state.items[j.id] = j;
         else if (j.device) state.manuals[j.device] = j;
+        else if (j.place) state.rules[j.id] = j;
         figuresOf(j).forEach(function (a) { figs[a] = true; });
       });
     })).then(function () {
@@ -358,7 +367,7 @@
     var page = parts[0] || "home";
     document.querySelectorAll(".nav a").forEach(function (a) {
       var n = a.getAttribute("data-nav");
-      var on = n === page || (n === "home" && (page === "item" || page === "kit")) || (n === "manuals" && page === "manual") || (n === "about" && page === "updates");
+      var on = n === page || (n === "home" && (page === "item" || page === "kit")) || (n === "manuals" && page === "manual") || (n === "rules" && page === "rule") || (n === "about" && page === "updates");
       a.classList.toggle("on", on);
       if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
     });
@@ -369,6 +378,8 @@
     else if (page === "kit") r = renderKit();
     else if (page === "manuals") r = renderManuals();
     else if (page === "manual") r = renderManual(decodeURIComponent(parts[1] || ""));
+    else if (page === "rules") r = renderRules();
+    else if (page === "rule") r = renderRule(decodeURIComponent(parts[1] || ""));
     else if (page === "tools") r = renderTools(parts[1] || "exposure");
     else if (page === "about" || page === "updates") r = renderAbout();
     else r = renderHome();
@@ -746,6 +757,53 @@
       }));
       if (m.source) add(view, el("div", { class: "source" }, "Summarised from the official manual. ",
         m.source.url ? el("a", { href: m.source.url, target: "_blank", rel: "noopener", text: "Full manual" }) : null));
+    });
+  }
+
+  // ---------- Rules (drone and photo rules by place) ----------
+  var RULES_STALE_DAYS = 180;
+  function ageDays(date) { return Math.floor((Date.now() - new Date(date + "T00:00:00").getTime()) / 864e5); }
+  function monthYear(date) {
+    return new Date(date + "T00:00:00").toLocaleDateString(undefined, { month: "short", year: "numeric" });
+  }
+  function checkedPill(date) {
+    var old = ageDays(date) > RULES_STALE_DAYS;
+    return el("span", { class: "pill " + (old ? "warn" : "ok"), text: (old ? "Old: " : "Checked ") + monthYear(date) });
+  }
+  function renderRules() {
+    add(view, [header("Rules"), el("p", { class: "muted", text: "Drone, photo and video rules by place. Saved for offline, so they work when you land." })]);
+    var list = (state.index.rules || []).slice().sort(function (a, b) { return (a.country + a.place).localeCompare(b.country + b.place); });
+    if (!list.length) { add(view, el("p", { class: "muted", text: "No places yet." })); return; }
+    add(view, list.map(function (r) {
+      return el("a", { class: "row", href: "#/rule/" + r.id },
+        el("span", null, el("b", { text: r.place + (r.place !== r.country ? ", " + r.country : "") }), el("span", { class: "muted", text: r.summary })),
+        checkedPill(r.checked));
+    }));
+    add(view, el("p", { class: "muted", style: "margin-top:14px", text: "Going somewhere new? Ask Claude to add it before you travel." }));
+  }
+  function renderRule(id) {
+    add(view, header(null, "#/rules", "Rules"));
+    return loadRule(id).then(function (r) {
+      var age = ageDays(r.checked);
+      add(view, [
+        el("h2", { text: r.place }),
+        el("div", { class: "muted", text: r.country + " · last checked " + new Date(r.checked + "T00:00:00").toLocaleDateString() }),
+        el("div", { class: "note " + (age > RULES_STALE_DAYS ? "bad" : "warn") },
+          rich((age > RULES_STALE_DAYS ? "**Checked over " + Math.floor(age / 30) + " months ago.** " : "") +
+            "Rules change and enforcement varies. This is a field reference, not legal advice: check the official sources, the DJI Fly map and local signs before you fly.")),
+        r.verdict ? el("div", { class: "card", style: "margin:8px 0" }, el("p", { style: "margin:0" }, rich(r.verdict))) : null,
+        el("div", { class: "lab", text: "Quick reference" })
+      ]);
+      add(view, (r.sections || []).map(function (s, i) {
+        return el("details", { open: i === 0 }, el("summary", { text: s.title }), el("div", null, blocks(s.blocks || [])));
+      }));
+      if ((r.sources || []).length) add(view, [
+        el("div", { class: "lab", text: "Sources" }),
+        el("ul", { class: "list" }, r.sources.map(function (src) {
+          return el("li", null, el("a", { href: src.url, target: "_blank", rel: "noopener", text: src.name }),
+            el("span", { class: "muted", text: src.official ? " · official" : " · travel guide, not official" }));
+        }))
+      ]);
     });
   }
 
@@ -1142,7 +1200,7 @@
       header("About"),
       el("div", { class: "card" },
         el("div", { class: "muted", text: "Saved on this phone" }),
-        el("div", { style: "font-size:20px;font-weight:800", text: count + " guides, basics and lessons · " + (state.index.manuals || []).length + " manuals" }),
+        el("div", { style: "font-size:20px;font-weight:800", text: count + " guides, basics and lessons · " + (state.index.manuals || []).length + " manuals · " + (state.index.rules || []).length + " places" }),
         status, btn),
       notesSection(),
       fold("whatsnew", "What's new", (state.index.changes || []).length, false, (state.index.changes || []).map(function (c) {

@@ -41,6 +41,10 @@ Check for updates** does the same on demand.
   shown under that heading on the Guides screen.
 - **Lessons** (`content/lessons/`): a condensed card with expandable "more" sections.
 - **Manuals** (`content/manuals/`): per-device quick reference.
+- **Rules** (`content/rules/`): drone, photo and video rules for a place
+  (`place`, `country`, `checked` date, `verdict`, `sections` of blocks, `sources`).
+  Every place needs at least one official source. The app marks a place as old
+  once `checked` is more than 180 days ago, so re-check and update the date.
 
 ### Device steps in a guide
 

@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-29.2",
+  "version": "2026-11-29.3",
   "devices": [
     {
       "id": "canon-r10",
@@ -85,6 +85,11 @@
     }
   ],
   "changes": [
+    {
+      "date": "2026-11-29",
+      "kind": "new",
+      "text": "Rules tab: drone, photo and video rules by place, starting with Bali. Each place shows when it was last checked and its sources"
+    },
     {
       "date": "2026-11-29",
       "kind": "updated",
@@ -1358,6 +1363,16 @@
         "uv"
       ],
       "file": "basics/lens-filters.json"
+    }
+  ],
+  "rules": [
+    {
+      "id": "bali",
+      "place": "Bali",
+      "country": "Indonesia",
+      "checked": "2026-11-29",
+      "summary": "Drone flying, bringing a drone in, temple and ceremony etiquette",
+      "file": "rules/bali.json"
     }
   ]
 }

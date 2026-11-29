@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-29.2",
+  "version": "2026-11-29.3",
   "devices": [
     {
       "id": "canon-r10",
@@ -56,6 +56,10 @@
     {
       "id": "colour",
       "name": "Colour"
+    },
+    {
+      "id": "aerial",
+      "name": "Aerial"
     }
   ],
   "manuals": [
@@ -85,6 +89,11 @@
     }
   ],
   "changes": [
+    {
+      "date": "2026-11-29",
+      "kind": "new",
+      "text": "Guide: 10 cinematic drone moves with stick and path diagrams, settings per move and LITO X1 auto modes, under a new Aerial topic"
+    },
     {
       "date": "2026-11-29",
       "kind": "updated",
@@ -1051,6 +1060,48 @@
         }
       },
       "file": "guides/flat-colour.json"
+    },
+    {
+      "id": "cinematic-drone-moves",
+      "type": "guide",
+      "mode": "video",
+      "topic": "aerial",
+      "title": "Cinematic drone moves",
+      "summary": "Ten classic camera moves: orbit, reveal, rocket, follow and more.",
+      "tags": [
+        "drone",
+        "cinematic",
+        "orbit",
+        "reveal",
+        "rocket",
+        "dronie",
+        "helix",
+        "pull back",
+        "flyover",
+        "fpv",
+        "sticks",
+        "b-roll"
+      ],
+      "appliesTo": [
+        "drone"
+      ],
+      "devices": {
+        "dji-lito-x1": {
+          "status": "ok",
+          "steps": [
+            "Run the pre-flight checks (Manuals › DJI LITO X1) and set Max Altitude, Max Distance and Auto RTH Altitude.",
+            "Flight mode switch to **C (Cine)** for most moves. Use **N** for Follow, Low and fast, and any FocusTrack or QuickShots move.",
+            "Gimbal to **Follow** mode (DJI Fly › Settings › Control) to keep the horizon level.",
+            "Camera to **Pro** mode: shutter 1/50 s at 25 fps, ISO 100, manual white balance. Fit an ND filter in daylight.",
+            "Tilt the camera with the **gimbal dial** on the remote.",
+            "For assisted moves, tap the **FocusTrack** icon (left of the camera view): **POI** for the Orbit and Rising orbit, **Spotlight** for the Pull-back, **ActiveTrack** for the Follow.",
+            "For automatic preset moves, open **Shooting Modes** (right of the camera view) › **QuickShots** or **MasterShots**.",
+            "Press **Flight Pause** on the remote at any time to stop and hover."
+          ],
+          "note": "The LITO X1 manual confirms FocusTrack, QuickShots, MasterShots and Cruise Control, but names only the Boomerang and Asteroid QuickShots. Check whether DJI Fly also shows Dronie, Rocket and Helix."
+        }
+      },
+      "file": "guides/cinematic-drone-moves.json"
     },
     {
       "id": "backlit",

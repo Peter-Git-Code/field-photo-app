@@ -61,5 +61,12 @@
       "url": "https://commons.wikimedia.org/wiki/File:Austrian_Skier_Demonstrating_Correct_carving_form.jpg",
       "license": "CC0"
     }
-  }
+  },
+  "after": [
+    {
+      "t": "link",
+      "id": "cinematic-drone-moves",
+      "text": "Cinematic drone moves: follow, orbit and more"
+    }
+  ]
 }

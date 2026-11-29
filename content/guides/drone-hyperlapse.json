@@ -192,6 +192,11 @@
         "Shutter longer than about 1 s may force a 3 s interval.",
         "Over a road or crowd, keep the height up and keep moving."
       ]
+    },
+    {
+      "t": "link",
+      "id": "cinematic-drone-moves",
+      "text": "Cinematic drone moves to fly by hand"
     }
   ],
   "devices": {

@@ -1,0 +1,781 @@
+{
+  "id": "cinematic-drone-moves",
+  "type": "guide",
+  "mode": "video",
+  "topic": "aerial",
+  "title": "Cinematic drone moves",
+  "summary": "Ten classic camera moves: orbit, reveal, rocket, follow and more.",
+  "tags": [
+    "drone",
+    "cinematic",
+    "orbit",
+    "reveal",
+    "rocket",
+    "dronie",
+    "helix",
+    "pull back",
+    "flyover",
+    "fpv",
+    "sticks",
+    "b-roll"
+  ],
+  "appliesTo": [
+    "drone"
+  ],
+  "blocks": [
+    {
+      "t": "p",
+      "text": "Ten moves that make drone footage look planned rather than wandering. Each one is a single, steady stick input or a mix of two, held for 10–15 seconds. Learn them one at a time, then cut them together."
+    },
+    {
+      "t": "settings",
+      "items": [
+        [
+          "Flight mode",
+          "C (Cine)"
+        ],
+        [
+          "Frame rate",
+          "24/25 fps"
+        ],
+        [
+          "Shutter",
+          "1/50 s"
+        ],
+        [
+          "ISO",
+          "100"
+        ],
+        [
+          "Filter",
+          "ND8–ND64"
+        ],
+        [
+          "White bal.",
+          "5600 K"
+        ],
+        [
+          "Gimbal",
+          "Follow"
+        ],
+        [
+          "Clip length",
+          "10–15 s"
+        ]
+      ],
+      "note": "Shutter is double the frame rate. For Follow and Low and fast use N mode and 50/60 fps at 1/100–1/125 s. Lock exposure and white balance before a move, or they drift as the view changes."
+    },
+    {
+      "t": "kit",
+      "items": [
+        "Full batteries (one move takes several tries)",
+        "ND filter set",
+        "Clean lens",
+        "Open area with a clear flight path"
+      ]
+    },
+    {
+      "t": "figure",
+      "src": "figures/drone-moves.svg",
+      "alt": "Ten small diagrams, one per move, each showing the flight path from the top or side and which way to push the left and right sticks, plus where the gimbal points.",
+      "caption": "Sticks shown in Mode 2, DJI's default: left stick climbs and turns, right stick flies forward, back and sideways."
+    },
+    {
+      "t": "h",
+      "text": "The moves at a glance"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Move",
+        "Sticks (Mode 2)",
+        "Good for"
+      ],
+      "rows": [
+        [
+          "1 Orbit",
+          "R sideways + L turn the other way",
+          "A building, rock, person standing still"
+        ],
+        [
+          "2 Pull-back tilt-up",
+          "R back, gimbal up",
+          "Opening shot, showing where you are"
+        ],
+        [
+          "3 Rise up",
+          "L up, camera level",
+          "Landscape reveal from behind a foreground"
+        ],
+        [
+          "4 Follow",
+          "R forward at the subject's speed",
+          "Walkers, bikes, cars, boats"
+        ],
+        [
+          "5 Rocket with a twist",
+          "L up + slight turn, camera down",
+          "Patterns from above, an ending shot"
+        ],
+        [
+          "6 Push-in turn",
+          "R forward + slight L turn",
+          "Adding sweep to a simple push"
+        ],
+        [
+          "7 Flyover reveal",
+          "R forward over an obstacle",
+          "Hiding then showing a view"
+        ],
+        [
+          "8 Low and fast",
+          "R forward, low, N mode",
+          "Energy, speed, action"
+        ],
+        [
+          "9 Rising orbit",
+          "Orbit + L up, gimbal down",
+          "A hero subject, a closing shot"
+        ],
+        [
+          "10 Tilt-up reveal",
+          "R forward, gimbal down to level",
+          "Opening a scene from the ground"
+        ]
+      ]
+    },
+    {
+      "t": "note",
+      "tone": "warn",
+      "text": "Several moves fly backwards or sideways, where the camera can't see. Check the path yourself first and keep the drone in sight."
+    }
+  ],
+  "steps": [
+    "Run your pre-flight checks and set height and distance limits for local rules.",
+    "Set the camera to manual: **1/50 s at 25 fps** (double the frame rate), ISO 100, manual white balance. Add an **ND filter** if the picture is too bright at that shutter.",
+    "Switch to **Cine** mode for slow, smooth stick response. Use Normal only for Follow and Low and fast.",
+    "Pick one move. Decide where the shot **starts** and **ends** before you take off.",
+    "Fly the path once slowly without recording and check for branches, wires and people.",
+    "Start recording, **hover 2–3 s**, then ease into the move. Don't jab the sticks.",
+    "Hold the inputs **small and steady** for 10–15 s. Change one thing at a time.",
+    "Ease out, hover 2–3 s more, then stop recording. The still ends give you clean cut points in the edit.",
+    "Fly each move 2–3 times at different speeds and keep the smoothest take."
+  ],
+  "after": [
+    {
+      "t": "more",
+      "title": "1. The Orbit",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The drone circles the subject while the camera keeps pointing at it. Background slides past behind the subject, so it looks three-dimensional."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Setting",
+            "Value"
+          ],
+          "rows": [
+            [
+              "Mode",
+              "C"
+            ],
+            [
+              "Distance",
+              "10–30 m from the subject"
+            ],
+            [
+              "Height",
+              "10–30 m"
+            ],
+            [
+              "Gimbal",
+              "Tilted down 10–20°"
+            ],
+            [
+              "Length",
+              "Quarter to half a circle, 10–15 s"
+            ]
+          ]
+        },
+        {
+          "t": "list",
+          "items": [
+            "Put the subject in the middle of the frame.",
+            "Push the **right stick sideways** to fly left or right.",
+            "Push the **left stick the other way** to turn back towards the subject. Too little turn and the subject slides out of frame; too much and it drifts the other way.",
+            "Find the balance and hold both sticks still. A bigger circle needs less turn and looks smoother."
+          ]
+        },
+        {
+          "t": "note",
+          "tone": "ok",
+          "text": "**LITO X1:** **FocusTrack › POI** does it for you. Fly in N mode, tap the FocusTrack icon or drag a box round the subject, choose **POI**, set direction and speed on the trace wheel and start. Press **Flight Pause** to stop."
+        },
+        {
+          "t": "tips",
+          "items": [
+            "Mid-height (10–20 m) shows both the subject and its surroundings.",
+            "Pick a subject with something behind it: an empty sky background hides the circling."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "more",
+      "title": "2. The Pull-Back Tilt-Up",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Start close on the subject with the camera looking down, then fly back while tilting up. It goes from detail to the whole scene in one shot, a classic opener."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Setting",
+            "Value"
+          ],
+          "rows": [
+            [
+              "Mode",
+              "C"
+            ],
+            [
+              "Start",
+              "3–10 m from the subject, low"
+            ],
+            [
+              "Gimbal",
+              "From 45–60° down to level, slowly"
+            ],
+            [
+              "Speed",
+              "Slow and steady backwards"
+            ],
+            [
+              "Length",
+              "10–15 s"
+            ]
+          ]
+        },
+        {
+          "t": "list",
+          "items": [
+            "Frame the subject with the gimbal tilted down.",
+            "Pull the **right stick back** to fly backwards.",
+            "Turn the **gimbal dial** slowly upwards as you go, so the subject stays in frame and the horizon comes in.",
+            "Optional: add a little **left stick up** to climb as you pull back."
+          ]
+        },
+        {
+          "t": "note",
+          "tone": "ok",
+          "text": "**LITO X1:** **FocusTrack › Spotlight** keeps the camera on the subject while you pull back on the right stick, so you only fly the path. If your DJI Fly lists **QuickShots › Dronie**, it flies back and up automatically."
+        },
+        {
+          "t": "tips",
+          "items": [
+            "Turn round and look behind the drone before you start: the camera can't see where it's going."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "more",
+      "title": "3. The Rise Up",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Start low behind something close, camera level, and climb straight up. The landscape appears over the foreground."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Setting",
+            "Value"
+          ],
+          "rows": [
+            [
+              "Mode",
+              "C"
+            ],
+            [
+              "Start",
+              "1–2 m above ground, behind a wall, bush or rocks"
+            ],
+            [
+              "Gimbal",
+              "Level, on the horizon"
+            ],
+            [
+              "Climb",
+              "Steady; C mode's slow climb is ideal"
+            ],
+            [
+              "Length",
+              "10–15 s"
+            ]
+          ]
+        },
+        {
+          "t": "list",
+          "items": [
+            "Hover low behind a foreground object that blocks most of the view.",
+            "Keep the camera **level** with the horizon.",
+            "Push the **left stick up** and hold it. Don't turn or drift sideways.",
+            "Stop once the view is fully revealed and hover for the end of the shot."
+          ]
+        },
+        {
+          "t": "note",
+          "tone": "ok",
+          "text": "**LITO X1:** No auto mode needed: fly it by hand in **C** mode. Take off from flat ground first, not from your hand, then lower to the start height."
+        },
+        {
+          "t": "tips",
+          "items": [
+            "The closer the foreground, the stronger the reveal.",
+            "Tilt the gimbal down a touch near the top to keep a subject in view."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "more",
+      "title": "4. The Follow",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The drone flies behind a moving subject at the same speed. The background rushes past, so the shot feels like travelling with them."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Setting",
+            "Value"
+          ],
+          "rows": [
+            [
+              "Mode",
+              "C for walkers, N for bikes and cars"
+            ],
+            [
+              "Position",
+              "5–15 m behind, 3–10 m above"
+            ],
+            [
+              "Gimbal",
+              "Level or slightly down"
+            ],
+            [
+              "Speed",
+              "Match the subject; keep the gap the same"
+            ],
+            [
+              "Length",
+              "10–20 s"
+            ]
+          ]
+        },
+        {
+          "t": "list",
+          "items": [
+            "Put the drone behind the subject, lined up with their direction.",
+            "Push the **right stick forward** to match their speed. Keep the gap the same.",
+            "Leave space in the frame ahead of them, where they're going.",
+            "For a variation, fly slightly to one side or overtake slowly."
+          ]
+        },
+        {
+          "t": "note",
+          "tone": "ok",
+          "text": "**LITO X1:** **FocusTrack › ActiveTrack** follows on its own: people at 4–20 m, vehicles and boats at 6–100 m. Slide the **trace wheel** to move round to the side or front while it tracks. Not for subjects over 12 m/s, near branches, wires or water, or with children."
+        }
+      ]
+    },
+    {
+      "t": "more",
+      "title": "5. Rocket (with a Twist)",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The camera looks straight down from above the subject while the drone climbs and slowly turns. The subject shrinks to the middle of a spinning pattern."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Setting",
+            "Value"
+          ],
+          "rows": [
+            [
+              "Mode",
+              "C"
+            ],
+            [
+              "Start",
+              "5–10 m directly above the subject"
+            ],
+            [
+              "End",
+              "40–60 m"
+            ],
+            [
+              "Gimbal",
+              "Straight down (-90°)"
+            ],
+            [
+              "Turn",
+              "About a quarter turn over the whole climb"
+            ],
+            [
+              "Length",
+              "10–15 s"
+            ]
+          ]
+        },
+        {
+          "t": "list",
+          "items": [
+            "Fly directly over the subject and turn the **gimbal dial** all the way down.",
+            "Centre the subject in the frame.",
+            "Push the **left stick up** to climb, and **slightly sideways** to turn at the same time.",
+            "Keep the turn tiny. Too fast looks dizzy."
+          ]
+        },
+        {
+          "t": "note",
+          "tone": "ok",
+          "text": "**LITO X1:** Fly it by hand in C mode. If your DJI Fly lists **QuickShots › Rocket**, it does the climb without the twist."
+        },
+        {
+          "t": "tips",
+          "items": [
+            "Strong shapes work best: a roundabout, a jetty, a person lying in a field.",
+            "Reverse it in the edit for a descending spin into the subject."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "more",
+      "title": "6. The Push-In Turn",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "A forward push with a slow turn. The scene rotates as you move, adding a sweeping feel to a plain forward shot."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Setting",
+            "Value"
+          ],
+          "rows": [
+            [
+              "Mode",
+              "C"
+            ],
+            [
+              "Speed",
+              "Slow forward"
+            ],
+            [
+              "Turn",
+              "Small and steady"
+            ],
+            [
+              "Gimbal",
+              "Level or slightly down"
+            ],
+            [
+              "Length",
+              "10–15 s"
+            ]
+          ]
+        },
+        {
+          "t": "list",
+          "items": [
+            "Line up the subject ahead and slightly off to one side.",
+            "Push the **right stick forward**.",
+            "Add a small, steady **left stick sideways** to turn towards the subject.",
+            "For a curving arc, also push the right stick a little sideways, the opposite way to the turn."
+          ]
+        },
+        {
+          "t": "note",
+          "tone": "ok",
+          "text": "**LITO X1:** **Cruise Control** locks the forward speed so you only have to manage the turn. Set it up in DJI Fly before the flight (see the LITO X1 manual)."
+        }
+      ]
+    },
+    {
+      "t": "more",
+      "title": "7. The Flyover Reveal",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Fly forward over something that blocks the view (a treeline, ridge, rooftop) to reveal what's beyond."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Setting",
+            "Value"
+          ],
+          "rows": [
+            [
+              "Mode",
+              "C"
+            ],
+            [
+              "Start",
+              "Low and close behind the obstacle"
+            ],
+            [
+              "Clearance",
+              "At least 5 m over the top"
+            ],
+            [
+              "Gimbal",
+              "Level; dip slightly as you pass the top"
+            ],
+            [
+              "Length",
+              "10–15 s"
+            ]
+          ]
+        },
+        {
+          "t": "list",
+          "items": [
+            "Hover with the obstacle filling the bottom of the frame.",
+            "Push the **right stick forward**, adding **left stick up** if needed to clear it.",
+            "Tilt down slightly as you pass over the top, then back to level as the view opens.",
+            "Keep going a few seconds after the reveal before stopping."
+          ]
+        },
+        {
+          "t": "note",
+          "tone": "ok",
+          "text": "**LITO X1:** Fly it by hand in C mode; **Cruise Control** keeps the speed even. Set the **Auto RTH altitude** above the obstacle: signal can drop once the drone is behind a ridge or building."
+        },
+        {
+          "t": "tips",
+          "items": [
+            "Fly it the other way round too: flying back over the obstacle hides the view."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "more",
+      "title": "8. Low and Fast",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Fly close to the ground or past obstacles at speed. Nearby objects rush past and it feels fast even on a small screen."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Setting",
+            "Value"
+          ],
+          "rows": [
+            [
+              "Mode",
+              "N; S only with lots of space and experience"
+            ],
+            [
+              "Height",
+              "2–5 m over open ground, a field, a beach"
+            ],
+            [
+              "Frame rate",
+              "50/60 fps, 1/100–1/125 s"
+            ],
+            [
+              "Gimbal",
+              "Level"
+            ],
+            [
+              "Length",
+              "5–10 s"
+            ]
+          ]
+        },
+        {
+          "t": "list",
+          "items": [
+            "Choose a long, open, flat path with nothing to hit and no people.",
+            "Stand **behind the drone** looking down its path, so you can see the gap ahead.",
+            "Push the **right stick forward** smoothly to full speed and hold a steady height.",
+            "Slow down well before the end of the clear path."
+          ]
+        },
+        {
+          "t": "note",
+          "tone": "ok",
+          "text": "**LITO X1:** Fly it by hand. In **S** mode obstacle avoidance is **off** and the drone needs about **40 m to stop**, so use N unless the path is long and empty. Over calm water keep above 2–3 m: the downward sensors can misread it."
+        },
+        {
+          "t": "tips",
+          "items": [
+            "Shoot 50/60 fps and slow it to 25 fps later if it's too fast.",
+            "Height is what makes it look fast: the lower, the faster it feels."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "more",
+      "title": "9. The Rising Orbit",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "An orbit while climbing, so the drone spirals up round the subject. A strong closing or hero shot."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Setting",
+            "Value"
+          ],
+          "rows": [
+            [
+              "Mode",
+              "C"
+            ],
+            [
+              "Start",
+              "5–10 m high, 10–20 m out"
+            ],
+            [
+              "End",
+              "30–50 m"
+            ],
+            [
+              "Gimbal",
+              "Tilt down as you climb"
+            ],
+            [
+              "Length",
+              "15–20 s"
+            ]
+          ]
+        },
+        {
+          "t": "list",
+          "items": [
+            "Start an orbit: **right stick sideways**, **left stick turning the other way**.",
+            "Once it's smooth, also push the **left stick up** to climb.",
+            "Tilt the **gimbal down** slowly as you rise to keep the subject centred."
+          ]
+        },
+        {
+          "t": "note",
+          "tone": "ok",
+          "text": "**LITO X1:** Start **FocusTrack › POI** on the subject (N mode), then push the **left stick up** while it circles. The camera stays on the subject by itself. If your DJI Fly lists **QuickShots › Helix**, it flies the whole spiral."
+        }
+      ]
+    },
+    {
+      "t": "more",
+      "title": "10. The Tilt-Up Reveal",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Start looking at the ground and fly forward while tilting up to the horizon. The scene opens in front of you."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Setting",
+            "Value"
+          ],
+          "rows": [
+            [
+              "Mode",
+              "C"
+            ],
+            [
+              "Start gimbal",
+              "40–60° down"
+            ],
+            [
+              "End gimbal",
+              "Level, on the horizon"
+            ],
+            [
+              "Tilt",
+              "Slow, spread over 6–10 s"
+            ],
+            [
+              "Speed",
+              "Slow forward"
+            ]
+          ]
+        },
+        {
+          "t": "list",
+          "items": [
+            "Frame the scene with the camera on the horizon, then turn the **gimbal dial** down 40–60°.",
+            "Push the **right stick forward** gently.",
+            "Turn the gimbal dial **slowly up** until the horizon is back where you framed it.",
+            "Hover a few seconds on the final view."
+          ]
+        },
+        {
+          "t": "note",
+          "tone": "ok",
+          "text": "**LITO X1:** Lower the **gimbal speed** and raise its smoothing in DJI Fly's gimbal settings, if your version has them, for an even tilt. **Cruise Control** keeps the forward speed steady."
+        },
+        {
+          "t": "tips",
+          "items": [
+            "Interesting ground (rocks, water, a path) makes the first second worth watching."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "link",
+      "id": "shutter-180",
+      "text": "Why 1/50 s at 25 fps: the 180° shutter rule"
+    },
+    {
+      "t": "link",
+      "id": "follow-subject",
+      "text": "Follow a subject with ActiveTrack"
+    },
+    {
+      "t": "link",
+      "id": "drone-hyperlapse",
+      "text": "Drone hyperlapse: the same moves as a time-lapse"
+    }
+  ],
+  "devices": {
+    "dji-lito-x1": {
+      "status": "ok",
+      "steps": [
+        "Run the pre-flight checks (Manuals › DJI LITO X1) and set Max Altitude, Max Distance and Auto RTH Altitude.",
+        "Flight mode switch to **C (Cine)** for most moves. Use **N** for Follow, Low and fast, and any FocusTrack or QuickShots move.",
+        "Gimbal to **Follow** mode (DJI Fly › Settings › Control) to keep the horizon level.",
+        "Camera to **Pro** mode: shutter 1/50 s at 25 fps, ISO 100, manual white balance. Fit an ND filter in daylight.",
+        "Tilt the camera with the **gimbal dial** on the remote.",
+        "For assisted moves, tap the **FocusTrack** icon (left of the camera view): **POI** for the Orbit and Rising orbit, **Spotlight** for the Pull-back, **ActiveTrack** for the Follow.",
+        "For automatic preset moves, open **Shooting Modes** (right of the camera view) › **QuickShots** or **MasterShots**.",
+        "Press **Flight Pause** on the remote at any time to stop and hover."
+      ],
+      "note": "The LITO X1 manual confirms FocusTrack, QuickShots, MasterShots and Cruise Control, but names only the Boomerang and Asteroid QuickShots. Check whether DJI Fly also shows Dronie, Rocket and Helix."
+    }
+  },
+  "source": {
+    "title": "10 Cinematic Drone Moves to Fly Like a Pro (Flying Filmmaker)",
+    "url": "https://flyingfilmmakerpro.com",
+    "note": "Moves from the Flying Filmmaker guide, rewritten and expanded in our own words, plus the DJI Lito X1 User Manual."
+  }
+}

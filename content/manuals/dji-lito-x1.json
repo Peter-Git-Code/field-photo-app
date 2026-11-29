@@ -47,6 +47,9 @@
     },
     {
       "title": "Flight modes (C / N / S switch)",
+      "usedIn": [
+        "cinematic-drone-moves"
+      ],
       "blocks": [
         {
           "t": "table",
@@ -81,6 +84,9 @@
     },
     {
       "title": "Remote controls",
+      "usedIn": [
+        "cinematic-drone-moves"
+      ],
       "blocks": [
         {
           "t": "table",
@@ -121,7 +127,8 @@
     {
       "title": "Intelligent flight modes",
       "usedIn": [
-        "drone-hyperlapse"
+        "drone-hyperlapse",
+        "cinematic-drone-moves"
       ],
       "blocks": [
         {

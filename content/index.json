@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-29.3",
+  "version": "2026-12-04.1",
   "devices": [
     {
       "id": "canon-r10",
@@ -85,6 +85,11 @@
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-04",
+      "kind": "new",
+      "text": "Lesson: Finding interesting shots, six habits for seeing photos on an ordinary walk"
+    },
     {
       "date": "2026-11-29",
       "kind": "new",
@@ -1086,6 +1091,22 @@
       ],
       "minutes": 2,
       "file": "lessons/shutter-180.json"
+    },
+    {
+      "id": "finding-shots",
+      "type": "lesson",
+      "mode": "photo",
+      "title": "Finding interesting shots",
+      "summary": "Six habits for seeing photos on an ordinary walk, from photographers on r/photography.",
+      "tags": [
+        "composition",
+        "light",
+        "seeing",
+        "practice",
+        "beginner"
+      ],
+      "minutes": 12,
+      "file": "lessons/finding-shots.json"
     },
     {
       "id": "exposure-triangle",

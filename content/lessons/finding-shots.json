@@ -1,0 +1,252 @@
+{
+  "id": "finding-shots",
+  "type": "lesson",
+  "mode": "photo",
+  "minutes": 12,
+  "title": "Finding interesting shots",
+  "summary": "Six habits for seeing photos on an ordinary walk, from photographers on r/photography.",
+  "tags": [
+    "composition",
+    "light",
+    "seeing",
+    "practice",
+    "beginner"
+  ],
+  "blocks": [
+    {
+      "t": "p",
+      "text": "A beginner asked r/photography why their walks never produce a \"wow\" photo. About 30 photographers answered. Almost none offered a clever subject. They offered **habits**."
+    },
+    {
+      "t": "list",
+      "items": [
+        "**Shoot for yourself.** \"If you don't impress yourself, don't expect anyone else to be impressed.\"",
+        "**Look for light, not subjects.** When in doubt, backlight or side light.",
+        "**Move your feet, height and lens.** Never settle for eye level.",
+        "**Make ordinary places a game.** Scavenger lists, limits, return visits.",
+        "**Take apart photos you like.** Learn the rules, then break them on purpose.",
+        "**Shoot a lot, keep few.** At first you keep 2 in 100. Then 5. Then 10."
+      ]
+    },
+    {
+      "t": "tips",
+      "title": "The two-minute scan",
+      "items": [
+        "Stand still. Look far, near, up, down, left and right.",
+        "Imagine it at wide angle, telephoto and macro.",
+        "Find a near, a middle and a far layer.",
+        "Where is the light from? Can you shoot into it or across it?",
+        "Look for colour, texture, contrast, action, stillness and humour.",
+        "Nothing after two minutes? Walk on."
+      ]
+    },
+    {
+      "t": "more",
+      "title": "1. Shoot for yourself",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Taste varies, so a photo made to please \"people\" pleases nobody in particular. Your own reaction is the filter you always carry."
+        },
+        {
+          "t": "p",
+          "text": "Before you press the shutter, finish the sentence **\"This photo is about…\"**: \"the shadow of the railing\", not \"a nice street\". Then remove anything in the frame that doesn't serve it, and step closer."
+        },
+        {
+          "t": "tips",
+          "title": "Try this",
+          "items": [
+            "On one walk, only shoot when something makes you stop. Write one line per keeper on why. After three walks, the lines describe your taste."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "more",
+      "title": "2. Look for light, not subjects",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Light from",
+            "Effect",
+            "Good for"
+          ],
+          "rows": [
+            [
+              "Behind you",
+              "Flat, few shadows",
+              "Colour, record shots"
+            ],
+            [
+              "The side",
+              "Texture and form",
+              "Bark, stone, faces"
+            ],
+            [
+              "Behind subject",
+              "Rim light, silhouette",
+              "Mood, shape"
+            ],
+            [
+              "Overhead",
+              "Short hard shadows",
+              "Shade, patterns"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "**Hard light** (direct sun) gives crisp shadows. **Soft light** (cloud, open shade) wraps round things. Into the light, use **−1 EV** for a silhouette or **+1 EV** for detail in the subject."
+        },
+        {
+          "t": "tips",
+          "title": "Try this",
+          "items": [
+            "Take 20 frames where the subject is a shadow, beam, reflection or silhouette.",
+            "Walk round one subject so the light hits it from the front, side and back. Compare."
+          ]
+        },
+        {
+          "t": "link",
+          "id": "backlit",
+          "text": "Backlit photography"
+        },
+        {
+          "t": "link",
+          "id": "light-phases",
+          "text": "Golden and blue hour"
+        }
+      ]
+    },
+    {
+      "t": "more",
+      "title": "3. Move your feet, height and lens",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "**Low** angles make subjects loom and swap clutter for sky. **High** angles show patterns.",
+            "**Wide and close** exaggerates the foreground. **Telephoto from far** stacks layers together. Zooming isn't the same as walking: only moving changes near against far.",
+            "**Foreground at the edge** (a branch, a door frame) leads the eye in and adds depth. Painters call it repoussoir.",
+            "**Shoot through** leaves, fences or glass at a wide aperture for a soft frame."
+          ]
+        },
+        {
+          "t": "tips",
+          "title": "Try this",
+          "items": [
+            "Make 8 frames of one ordinary subject: ground level, above, through something, two steps left, two steps right, wide and close, telephoto from far."
+          ]
+        },
+        {
+          "t": "link",
+          "id": "focal-length",
+          "text": "Focal length"
+        },
+        {
+          "t": "link",
+          "id": "depth-of-field",
+          "text": "Depth of field and blur"
+        }
+      ]
+    },
+    {
+      "t": "more",
+      "title": "4. Make ordinary places a game",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "With no brief, your eye skims for \"something good\" and finds nothing. A limit gives it a job."
+        },
+        {
+          "t": "list",
+          "items": [
+            "**Scavenger list:** something red, a reflection, a shadow that looks like something else, a close texture, a leading line.",
+            "**One focal length**, **one colour**, or **one block** for an hour.",
+            "**Twelve frames** only, like a short roll of film.",
+            "**Return** to one spot in sun, cloud, dusk, rain or fog. Bad weather and odd hours reward you."
+          ]
+        },
+        {
+          "t": "tips",
+          "title": "Try this",
+          "items": [
+            "Pick a spot within five minutes of home and shoot it in four conditions over two weeks."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "more",
+      "title": "5. Take apart photos you like",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "**Rule of thirds:** subject on a line or a crossing. Turn on the grid.",
+            "**Figure-ground:** the subject separates from the background by tone, colour or focus.",
+            "**Leading lines** and **frames within the frame** point at the subject.",
+            "**Negative space** around a small subject calms the picture.",
+            "**Check the edges** for cut-off feet, bright patches and stray poles before you press."
+          ]
+        },
+        {
+          "t": "tips",
+          "title": "Try this",
+          "items": [
+            "Collect five photos you love. For each, write the subject, the light and where things sit. Recreate one, then make three variations.",
+            "Pause a film on five frames and note where the people are placed."
+          ]
+        },
+        {
+          "t": "link",
+          "id": "composition",
+          "text": "Composition"
+        }
+      ]
+    },
+    {
+      "t": "more",
+      "title": "6. Shoot a lot, keep few",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Photo walks often produce nothing, and that's normal. On old contact sheets, even famous photographers circled one or two frames per roll. Ansel Adams is widely quoted as saying twelve significant photographs a year is a good crop."
+        },
+        {
+          "t": "list",
+          "items": [
+            "**Fast pass:** flag anything that makes you stop.",
+            "**Group near-duplicates** and keep the best of each.",
+            "**Next day:** keep only what you'd show someone.",
+            "**Two rejects:** write why. That's your next lesson."
+          ]
+        },
+        {
+          "t": "tips",
+          "title": "Try this",
+          "items": [
+            "Log frames shot and frames kept after each outing. Watch the percentage over a month.",
+            "Keep a come-back list of places that need other light or another season."
+          ]
+        },
+        {
+          "t": "link",
+          "id": "drive-modes",
+          "text": "Drive modes"
+        },
+        {
+          "t": "link",
+          "id": "burst-action",
+          "text": "Burst for fast action"
+        }
+      ]
+    },
+    {
+      "t": "note",
+      "tone": "ok",
+      "text": "Based on the r/photography thread \"What's the key to finding interesting shots?\" (February 2026, 38 comments), with technique from standard photography teaching."
+    }
+  ]
+}

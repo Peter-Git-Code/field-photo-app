@@ -185,6 +185,12 @@ for f in (ROOT / "figures").glob("*.svg"):
     if rel not in used_figures:
         err(f"content/{rel} isn't used by any item")
 
+# CONTENT.md (the content map) must match content/.
+sys.path.insert(0, str(REPO / "tools"))
+import build_catalogue
+if not (REPO / "CONTENT.md").is_file() or (REPO / "CONTENT.md").read_text() != build_catalogue.build():
+    err("CONTENT.md is out of date. Run python3 tools/sync_index.py")
+
 if errors:
     print("\n".join(errors))
     sys.exit(1)

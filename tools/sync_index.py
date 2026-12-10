@@ -41,3 +41,10 @@ index["rules"] = rules
 
 index_path.write_text(json.dumps(index, indent=2, ensure_ascii=False) + "\n")
 print(f"index.json: {len(items)} items, {len(manuals)} manuals, {len(rules)} places, version {index['version']}")
+
+# Rebuild CONTENT.md, the content map Claude reads instead of every file.
+import sys
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import build_catalogue
+build_catalogue.OUT.write_text(build_catalogue.build())
+print("CONTENT.md rebuilt")

@@ -83,10 +83,15 @@
     {
       "t": "tips",
       "items": [
-        "Tape the focus ring once it's set.",
+        "Once focus is set, leave the ring alone and keep the camera switched on. Taping the ring doesn't help on lenses with electronic focus.",
         "Turn off long-exposure noise reduction to save time, or leave it on for cleaner single frames.",
         "Let your eyes adapt for 20 minutes and only use red light."
       ]
+    },
+    {
+      "t": "link",
+      "id": "focus-dark",
+      "text": "Basics: focusing in the dark"
     }
   ],
   "devices": {

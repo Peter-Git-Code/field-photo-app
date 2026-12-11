@@ -1,0 +1,168 @@
+{
+  "id": "focus-dark",
+  "type": "basic",
+  "mode": "photo",
+  "title": "Focusing in the dark",
+  "summary": "Sharp focus with a star, a torch, or no light at all.",
+  "tags": [
+    "focus",
+    "night",
+    "manual focus",
+    "forest",
+    "AF-assist"
+  ],
+  "blocks": [
+    {
+      "t": "p",
+      "text": "At night autofocus gives up and the screen is too dark to judge. Pick a method by what you can see."
+    },
+    {
+      "t": "table",
+      "head": [
+        "You can see",
+        "Do this"
+      ],
+      "rows": [
+        [
+          "A bright star, planet or the Moon",
+          "Manual focus on it in magnified live view"
+        ],
+        [
+          "Distant lights: a town, a mast",
+          "Autofocus on the light, then switch to MF"
+        ],
+        [
+          "Nothing, but you have a torch",
+          "Light the subject, autofocus, then MF"
+        ],
+        [
+          "Nothing, no torch, subject close",
+          "The camera's AF-assist light (a few metres)"
+        ],
+        [
+          "Nothing at all",
+          "Put a light at a set distance (table below)"
+        ]
+      ]
+    },
+    {
+      "t": "note",
+      "tone": "ok",
+      "text": "Best of all: **focus before dark**. Compose and focus while you can still see, switch to MF and don't touch the ring again."
+    },
+    {
+      "t": "h",
+      "text": "On a star"
+    },
+    {
+      "t": "list",
+      "items": [
+        "Switch to **MF**. Point at the brightest star, planet or a distant light.",
+        "Magnify the live view as far as it goes and move the box onto the star.",
+        "Turn the ring slowly until the star is the **smallest, sharpest point**. Go past it and come back.",
+        "Focus peaking rarely works on stars. Trust your eye."
+      ]
+    },
+    {
+      "t": "h",
+      "text": "With no light (a forest)"
+    },
+    {
+      "t": "list",
+      "items": [
+        "**Torch on the subject.** Shine a strong torch on a trunk or rock at the distance you want sharp. Autofocus on the lit spot, switch to **MF**, torch off.",
+        "**Put a light there.** Leave a head torch or a phone screen on the subject, or pace out the distance from the table below and leave it there. Focus on that point of light, then fetch it.",
+        "**AF-assist light.** Up to a few metres, the camera lights the subject itself while it autofocuses. Turn it on below.",
+        "**Not sure?** Take three frames focused near, middle and far, and keep the best or stack them."
+      ]
+    },
+    {
+      "t": "table",
+      "head": [
+        "APS-C lens",
+        "f/4",
+        "f/5.6",
+        "f/8"
+      ],
+      "rows": [
+        [
+          "18 mm",
+          "4.3 m",
+          "3 m",
+          "2.1 m"
+        ],
+        [
+          "24 mm",
+          "7.6 m",
+          "5.4 m",
+          "3.8 m"
+        ],
+        [
+          "35 mm",
+          "—",
+          "11.5 m",
+          "8 m"
+        ]
+      ]
+    },
+    {
+      "t": "p",
+      "text": "Focus at the distance shown: everything from **half that distance to the horizon** looks sharp on a phone or a small print. Stars come out slightly soft. For pin-sharp stars, focus at ∞ in a separate sky frame."
+    },
+    {
+      "t": "h",
+      "text": "Check it"
+    },
+    {
+      "t": "list",
+      "items": [
+        "Take a test frame at a very high ISO (12800) and 2–5 s. It's quick and bright enough to judge.",
+        "Zoom the playback to 100% on the subject and on a star.",
+        "Refocus after any zoom change, and every hour or so as the night cools."
+      ]
+    },
+    {
+      "t": "note",
+      "tone": "warn",
+      "text": "**Lenses with electronic focus** (like the R10's RF-S 18-150 mm) turn past ∞ with no hard stop, so the ∞ mark and taping the ring don't help. Focus may also shift when the camera switches off: keep it on and turn off auto power off while you shoot."
+    },
+    {
+      "t": "more",
+      "title": "Turn on the AF-assist light",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "A small lamp on the front of the camera, or a red pattern from a flash on the hot shoe, lights the subject while autofocus works. It only fires in autofocus, not during the shot."
+        },
+        {
+          "t": "list",
+          "items": [
+            "**Canon R10:** MENU › **AF** tab (pink) › **AF-assist beam firing › ON**. Use **One Shot** AF.",
+            "Half-press the shutter: the lamp lights until focus locks. Then switch to **MF** so the camera can't refocus.",
+            "Reaches a few metres at most. Further away, use a torch.",
+            "**Speedlite 420EX on the camera:** its red beam reaches from about 0.7 m. If the flash's beam doesn't fire, the camera's own lamp does the job.",
+            "Turn it **OFF** again near other photographers or animals."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "tips",
+      "items": [
+        "Use the red light of your head torch to see controls. It keeps your night vision, and other people's.",
+        "Switch the app to **Night** theme before you start.",
+        "Dew on the lens looks like bad focus. Wipe it, or strap a hand warmer to the barrel."
+      ]
+    },
+    {
+      "t": "link",
+      "id": "night-landscape",
+      "text": "Guide: night landscape"
+    },
+    {
+      "t": "link",
+      "id": "focus-stacking",
+      "text": "Guide: focus stacking"
+    }
+  ]
+}

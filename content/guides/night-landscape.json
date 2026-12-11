@@ -1,0 +1,257 @@
+{
+  "id": "night-landscape",
+  "type": "guide",
+  "mode": "photo",
+  "topic": "landscape",
+  "title": "Night landscape",
+  "summary": "Mountains, lakes and forests after dark, lit by the Moon, twilight or your own light.",
+  "tags": [
+    "night",
+    "moonlight",
+    "blue hour",
+    "blend",
+    "light painting",
+    "forest"
+  ],
+  "appliesTo": [
+    "camera"
+  ],
+  "blocks": [
+    {
+      "t": "settings",
+      "items": [
+        [
+          "Mode",
+          "M"
+        ],
+        [
+          "Aperture",
+          "f/4–5.6"
+        ],
+        [
+          "ISO",
+          "1600"
+        ],
+        [
+          "Shutter",
+          "15–30 s"
+        ],
+        [
+          "White bal.",
+          "4000 K"
+        ],
+        [
+          "Focus",
+          "Manual"
+        ]
+      ],
+      "note": "Start point for a full Moon at 18 mm. Half Moon: 1–2 min in Bulb. No Moon: see the blend below."
+    },
+    {
+      "t": "kit",
+      "items": [
+        "Tripod",
+        "Head torch with red light",
+        "Strong torch for focusing",
+        "Spare battery",
+        "Small dimmable LED (optional)",
+        "Flash (optional)"
+      ]
+    },
+    {
+      "t": "p",
+      "text": "Pick the method by the Moon. **Half to full Moon:** shoot the moonlit landscape in one frame. **No Moon:** the foreground goes black, so shoot it at blue hour or with a long exposure, and the sky separately, then blend them. **Close subject in the dark:** add a little light of your own."
+    },
+    {
+      "t": "table",
+      "head": [
+        "Method",
+        "ISO",
+        "Aperture",
+        "Shutter"
+      ],
+      "rows": [
+        [
+          "Moonlit (full Moon)",
+          "800–1600",
+          "f/4–5.6",
+          "15–30 s"
+        ],
+        [
+          "Blue-hour foreground",
+          "200–400",
+          "f/8",
+          "5–30 s"
+        ],
+        [
+          "Dark foreground, no Moon",
+          "1600",
+          "f/4",
+          "2–5 min (Bulb)"
+        ],
+        [
+          "Starry sky, 18 mm",
+          "6400",
+          "f/3.5",
+          "15 s"
+        ],
+        [
+          "LED-lit foreground",
+          "800–1600",
+          "f/5.6",
+          "15–30 s"
+        ]
+      ]
+    },
+    {
+      "t": "tool",
+      "tool": "stars",
+      "text": "Longest shutter before stars streak"
+    }
+  ],
+  "steps": [
+    "Plan with PhotoPills or a Moon app: Moon phase, where it rises, and when blue hour ends. A Moon low and to the side gives the best shadows.",
+    "Arrive in daylight. Find the frame, set the tripod and **focus while you can still see**. Switch to MF and leave the ring alone.",
+    "Switch the app to **Night** theme. Lens IS off, 2 s timer, RAW.",
+    "Take a test frame at ISO 12800 and 2–5 s to check the framing and focus quickly. Then go to the real settings.",
+    "Expose so the histogram sits in the middle, not crushed to the left. A night photo can be darker than this when you edit, but not brighter without noise.",
+    "Don't move the tripod between frames if you'll blend them later."
+  ],
+  "after": [
+    {
+      "t": "more",
+      "title": "Moonlit landscape",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Half to full Moon, with the Moon behind you or to the side, out of the frame.",
+            "It looks like daylight with stars. Set white balance to **4000 K** or lower to keep it looking like night.",
+            "Snow, water and pale rock reflect the most. Dark forest stays dark.",
+            "Fewer, fainter stars than a moonless night. That's normal."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "more",
+      "title": "Blue-hour foreground, night sky",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Set up before sunset. At blue hour, focus on the foreground and shoot it at **ISO 200–400, f/8**, a few seconds.",
+            "Don't touch the tripod. Wait about an hour until the sky is fully dark.",
+            "Refocus on a bright star (see Focusing in the dark) and shoot the sky: **ISO 6400, f/3.5, 15 s** at 18 mm.",
+            "Take 10–20 sky frames back to back. Stacking them cuts the noise a slow lens gives (Sequator on Windows, Starry Landscape Stacker on Mac)."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "more",
+      "title": "Blending foreground and sky",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Open both frames as layers in Photoshop, Affinity Photo or GIMP: sky on top, foreground below.",
+            "Select the sky on the top layer (Select Sky, or a soft brush along the horizon) and mask out everything else.",
+            "Match brightness and white balance at the edge so the join doesn't show.",
+            "Keep it honest: shoot both frames from the same spot on the same night, and the Milky Way where it really was."
+          ]
+        },
+        {
+          "t": "note",
+          "tone": "ok",
+          "text": "No blue hour? Shoot the foreground after dark instead: **ISO 1600, f/4, 2–5 min** in Bulb. Long-exposure noise reduction doubles the wait, but the shadows come out clean."
+        }
+      ]
+    },
+    {
+      "t": "more",
+      "title": "Lighting the foreground",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Use a small LED panel or torch at its **lowest brightness**, warm (3000–4000 K). Too bright looks fake.",
+            "Put it on the ground or a rock **10–30 m to the side**, not on the camera. Side light shows texture.",
+            "Leave it on for the whole exposure. Steady light looks natural; waving a torch leaves streaks.",
+            "Take a test frame, then dim it or move it further away."
+          ]
+        },
+        {
+          "t": "note",
+          "tone": "ok",
+          "text": "**Flash instead:** during a 15–30 s exposure, walk to the side and fire the flash by hand with its test button, aimed at the subject. One pop for a tree, two or three from different spots for a rock. A test flash can be very strong: stand further back, or cover the flash with a tissue."
+        },
+        {
+          "t": "note",
+          "tone": "warn",
+          "text": "Many dark-sky parks and some national parks don't allow artificial light. Check first, and switch off if anyone else is shooting."
+        }
+      ]
+    },
+    {
+      "t": "more",
+      "title": "In a forest",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Look for a clearing or forest edge with some sky. Under a closed canopy there's no Moon or star light at all.",
+            "Focus with a torch on a trunk or with the AF-assist light, then MF (see Focusing in the dark).",
+            "Light the trunks with a dim LED or a flash pop from the side. Fog or mist makes the beams glow.",
+            "Stars through the canopy need their own frame, focused at ∞."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "tips",
+      "items": [
+        "Let your eyes adapt for 20 minutes and use only the red light of your head torch.",
+        "Batteries drain fast in the cold. Keep the spare in an inside pocket.",
+        "Clear nights bring dew. A hand warmer strapped to the lens keeps it clear.",
+        "Tell someone where you're going, and know the way back in the dark."
+      ]
+    },
+    {
+      "t": "link",
+      "id": "focus-dark",
+      "text": "Basics: focusing in the dark"
+    },
+    {
+      "t": "link",
+      "id": "light-phases",
+      "text": "Basics: golden and blue hour"
+    },
+    {
+      "t": "link",
+      "id": "bulb-mode",
+      "text": "Guide: bulb mode for exposures over 30 s"
+    },
+    {
+      "t": "link",
+      "id": "milky-way",
+      "text": "Guide: Milky Way"
+    }
+  ],
+  "devices": {
+    "canon-r10": {
+      "status": "ok",
+      "steps": [
+        "**Mode dial to M.** With the RF-S 18-150 mm, stay at **18 mm**: it's the brightest setting (f/3.5). The lens gets darker as you zoom in.",
+        "Before dark: autofocus on the foreground, then switch to **MF**. In the dark: turn on **MENU › AF › AF-assist beam firing › ON**, use **One Shot** AF, focus, then MF.",
+        "**Set-up 2 › Power saving › Auto power off: Disable.** The lens focuses electronically and may lose its setting if the camera switches off.",
+        "**Shooting 8 › IS mode: Off** on the tripod.",
+        "**Shooting 7 › Drive mode › Self-timer: 2 sec.** Over 30 s: Mode dial to **B** and **Shooting 7 › Bulb timer**.",
+        "**Shooting 1 › Image quality: RAW.** **Shooting 5 › Long exp. noise reduction:** Auto for single frames, Disable for sky frames you'll stack.",
+        "Check focus in playback: magnify to 100%, then reset the ISO from the test value.",
+        "**Speedlite 420EX:** take it off the camera and fire it by hand with the pilot lamp button. It has no manual power setting, so that pop is strong: stand well back. On the hot shoe, its red beam can help autofocus from about 0.7 m."
+      ],
+      "note": "The AF-assist setting is on one of the AF tab pages; which page varies, so scroll the pink tab. Save the whole setup with Set-up 5 › Custom shooting mode › C2."
+    }
+  }
+}

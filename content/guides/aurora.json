@@ -75,7 +75,7 @@
   "steps": [
     "Check the Kp forecast and cloud cover. Go somewhere dark with a clear view north.",
     "Tripod down. Frame some foreground: trees, a hut, water to reflect the colour.",
-    "Manual focus: magnify the live view on a bright star until it's the smallest point. Tape the ring.",
+    "Manual focus: magnify the live view on a bright star until it's the smallest point. Then leave the ring alone.",
     "Widest aperture, ISO 3200, 8 s. White balance about 3500 K.",
     "Use the 2 s timer. Shoot, then check: streaky curtains mean shorten the shutter; too dark means raise ISO.",
     "Keep shooting. Displays come in waves, often around midnight, and can fade and return."
@@ -93,6 +93,11 @@
       "t": "link",
       "id": "milky-way",
       "text": "Same setup as the Milky Way guide"
+    },
+    {
+      "t": "link",
+      "id": "focus-dark",
+      "text": "Basics: focusing in the dark"
     }
   ],
   "devices": {

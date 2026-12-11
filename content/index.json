@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-04.1",
+  "version": "2026-12-10.1",
   "devices": [
     {
       "id": "canon-r10",
@@ -85,6 +85,21 @@
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-10",
+      "kind": "new",
+      "text": "Guide: night landscape. Moonlit scenes, blue-hour foregrounds, blending foreground and sky, lighting with an LED or flash, and forests"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "new",
+      "text": "Basics: focusing in the dark, from a bright star to a forest with no light, plus how to turn on the AF-assist light"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "updated",
+      "text": "Milky Way, star trails, aurora: dropped 'tape the focus ring', which doesn't hold on lenses with electronic focus"
+    },
     {
       "date": "2026-12-04",
       "kind": "new",
@@ -1063,6 +1078,42 @@
       "file": "guides/flat-colour.json"
     },
     {
+      "id": "night-landscape",
+      "type": "guide",
+      "mode": "photo",
+      "topic": "landscape",
+      "title": "Night landscape",
+      "summary": "Mountains, lakes and forests after dark, lit by the Moon, twilight or your own light.",
+      "tags": [
+        "night",
+        "moonlight",
+        "blue hour",
+        "blend",
+        "light painting",
+        "forest"
+      ],
+      "appliesTo": [
+        "camera"
+      ],
+      "devices": {
+        "canon-r10": {
+          "status": "ok",
+          "steps": [
+            "**Mode dial to M.** With the RF-S 18-150 mm, stay at **18 mm**: it's the brightest setting (f/3.5). The lens gets darker as you zoom in.",
+            "Before dark: autofocus on the foreground, then switch to **MF**. In the dark: turn on **MENU › AF › AF-assist beam firing › ON**, use **One Shot** AF, focus, then MF.",
+            "**Set-up 2 › Power saving › Auto power off: Disable.** The lens focuses electronically and may lose its setting if the camera switches off.",
+            "**Shooting 8 › IS mode: Off** on the tripod.",
+            "**Shooting 7 › Drive mode › Self-timer: 2 sec.** Over 30 s: Mode dial to **B** and **Shooting 7 › Bulb timer**.",
+            "**Shooting 1 › Image quality: RAW.** **Shooting 5 › Long exp. noise reduction:** Auto for single frames, Disable for sky frames you'll stack.",
+            "Check focus in playback: magnify to 100%, then reset the ISO from the test value.",
+            "**Speedlite 420EX:** take it off the camera and fire it by hand with the pilot lamp button. It has no manual power setting, so that pop is strong: stand well back. On the hot shoe, its red beam can help autofocus from about 0.7 m."
+          ],
+          "note": "The AF-assist setting is on one of the AF tab pages; which page varies, so scroll the pink tab. Save the whole setup with Set-up 5 › Custom shooting mode › C2."
+        }
+      },
+      "file": "guides/night-landscape.json"
+    },
+    {
       "id": "backlit",
       "type": "lesson",
       "mode": "photo",
@@ -1384,6 +1435,21 @@
         "uv"
       ],
       "file": "basics/lens-filters.json"
+    },
+    {
+      "id": "focus-dark",
+      "type": "basic",
+      "mode": "photo",
+      "title": "Focusing in the dark",
+      "summary": "Sharp focus with a star, a torch, or no light at all.",
+      "tags": [
+        "focus",
+        "night",
+        "manual focus",
+        "forest",
+        "AF-assist"
+      ],
+      "file": "basics/focus-dark.json"
     }
   ],
   "rules": [

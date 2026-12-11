@@ -70,7 +70,7 @@
   "steps": [
     "Moonless, clear night away from towns. Point at **Polaris** (north) for circles; any other direction gives arcs.",
     "Frame a strong foreground: a tree, a rock, a building.",
-    "Manual focus on a bright star, then tape the ring. Turn off lens IS and long-exposure noise reduction.",
+    "Manual focus on a bright star, then leave the ring alone. Turn off lens IS and long-exposure noise reduction.",
     "M mode: f/2.8, ISO 800, 30 s. Take one test frame and check the foreground isn't black.",
     "Set the interval timer just longer than the shutter (about 32 s) and the number of shots to unlimited.",
     "Leave it for an hour or more. Then stack the frames with StarStaX (computer) or a phone app."
@@ -88,6 +88,11 @@
       "t": "tool",
       "tool": "timelapse",
       "text": "Work out frames and time"
+    },
+    {
+      "t": "link",
+      "id": "focus-dark",
+      "text": "Basics: focusing in the dark"
     }
   ],
   "devices": {

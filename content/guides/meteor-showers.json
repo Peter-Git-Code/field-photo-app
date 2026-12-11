@@ -113,6 +113,11 @@
       "t": "tool",
       "tool": "stars",
       "text": "Work out the longest shutter"
+    },
+    {
+      "t": "link",
+      "id": "focus-dark",
+      "text": "Basics: focusing in the dark"
     }
   ],
   "devices": {
